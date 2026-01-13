@@ -1,6 +1,10 @@
 node_modules
 .env.enc
 
+artifacts
+cache
+coverage
+
 # Hardhat files
 /cache
 /artifacts
@@ -22,5 +26,7 @@ reports/
 yarn.lock
 
 .ignition
+ignition
+ignition/
 
 node_modules/
