@@ -22,3 +22,5 @@ reports/
 yarn.lock
 
 .ignition
+
+node_modules/
